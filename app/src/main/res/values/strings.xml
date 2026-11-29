@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MateLauncher</string>
+    <string name="client_name">MateClient</string>
+    <string name="welcome_message">Welcome to MateClient</string>
+    <string name="play_button">PLAY</string>
+    <string name="settings_button">Settings</string>
+    <string name="account_button">Add Account</string>
+</resources>
