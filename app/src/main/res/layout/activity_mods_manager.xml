@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#17131F"
+    android:padding="18dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:gravity="center_vertical"
+        android:text="MODS MANAGER"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Discover Minecraft mods from Modrinth"
+        android:textColor="#BDB5C9"
+        android:textSize="14sp"
+        android:layout_marginBottom="18dp" />
+
+    <EditText
+        android:id="@+id/modSearchInput"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:hint="Search mods..."
+        android:singleLine="true"
+        android:padding="14dp"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#BDB5C9"
+        android:background="#30263D"
+        android:inputType="text" />
+
+    <Button
+        android:id="@+id/modSearchButton"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:text="SEARCH MODS"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#914BFF"
+        android:layout_marginTop="10dp" />
+
+    <ProgressBar
+        android:id="@+id/modLoading"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone"
+        android:layout_margin="16dp" />
+
+    <TextView
+        android:id="@+id/modStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Search Modrinth to discover mods."
+        android:textColor="#BDB5C9"
+        android:textSize="14sp"
+        android:padding="10dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/modResults"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+    </ScrollView>
+
+</LinearLayout>
