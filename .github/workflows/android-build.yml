@@ -1,3 +1,4 @@
+
 name: MateLauncher Android Build
 
 on:
@@ -23,10 +24,7 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
-
-      - name: Install Android SDK 37
+      - name: Accept Android SDK licenses and install SDK
         run: |
           yes | sdkmanager --licenses
           sdkmanager "platforms;android-37" "build-tools;37.0.0"
@@ -44,3 +42,4 @@ jobs:
         with:
           name: MateLauncher-debug
           path: app/build/outputs/apk/debug/app-debug.apk
+          
