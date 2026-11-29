@@ -48,7 +48,6 @@
             android:textSize="12sp"
             android:textStyle="bold" />
 
-        <!-- Minecraft Version Selector -->
         <Spinner
             android:id="@+id/versionSpinner"
             android:layout_width="match_parent"
