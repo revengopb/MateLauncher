@@ -6,8 +6,8 @@
     <application
         android:allowBackup="false"
         android:label="MateLauncher"
-        android:icon="@drawable/ic_mate_creeper"
-        android:roundIcon="@drawable/ic_mate_creeper"
+        android:icon="@drawable/mate_logo"
+        android:roundIcon="@drawable/mate_logo"
         android:theme="@style/MateLauncherTheme"
         android:usesCleartextTraffic="false">
 
