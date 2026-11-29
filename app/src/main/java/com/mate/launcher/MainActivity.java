@@ -2,58 +2,44 @@ package com.mate.launcher;
 
 import android.app.Activity;
 import android.os.Bundle;
-import android.graphics.Color;
-import android.view.Gravity;
 import android.widget.Button;
-import android.widget.LinearLayout;
-import android.widget.TextView;
+import android.widget.Toast;
 
 public class MainActivity extends Activity {
-
-    private final int PURPLE = Color.rgb(145, 75, 255);
-    private final int BACKGROUND = Color.rgb(18, 12, 30);
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
 
-        LinearLayout layout = new LinearLayout(this);
-        layout.setOrientation(LinearLayout.VERTICAL);
-        layout.setGravity(Gravity.CENTER);
-        layout.setPadding(28, 28, 28, 28);
-        layout.setBackgroundColor(BACKGROUND);
+        setContentView(R.layout.activity_main);
 
-        TextView title = new TextView(this);
-        title.setText("MateLauncher");
-        title.setTextColor(Color.WHITE);
-        title.setTextSize(30);
-        title.setGravity(Gravity.CENTER);
+        Button playButton = findViewById(R.id.playButton);
+        Button accountButton = findViewById(R.id.accountButton);
+        Button modsButton = findViewById(R.id.modsButton);
+        Button settingsButton = findViewById(R.id.settingsButton);
 
-        TextView subtitle = new TextView(this);
-        subtitle.setText("Welcome to MateClient");
-        subtitle.setTextColor(Color.LTGRAY);
-        subtitle.setTextSize(16);
-        subtitle.setGravity(Gravity.CENTER);
-
-        Button play = new Button(this);
-        play.setText("PLAY");
-        play.setTextColor(Color.WHITE);
-        play.setBackgroundTintList(
-            android.content.res.ColorStateList.valueOf(PURPLE)
+        playButton.setOnClickListener(v ->
+            Toast.makeText(this,
+                "MateClient is coming soon!",
+                Toast.LENGTH_SHORT).show()
         );
 
-        Button accounts = new Button(this);
-        accounts.setText("Add Account");
+        accountButton.setOnClickListener(v ->
+            Toast.makeText(this,
+                "Account manager is coming soon!",
+                Toast.LENGTH_SHORT).show()
+        );
 
-        Button settings = new Button(this);
-        settings.setText("Settings");
+        modsButton.setOnClickListener(v ->
+            Toast.makeText(this,
+                "Mod manager is coming soon!",
+                Toast.LENGTH_SHORT).show()
+        );
 
-        layout.addView(title);
-        layout.addView(subtitle);
-        layout.addView(play);
-        layout.addView(accounts);
-        layout.addView(settings);
-
-        setContentView(layout);
+        settingsButton.setOnClickListener(v ->
+            Toast.makeText(this,
+                "Settings are coming soon!",
+                Toast.LENGTH_SHORT).show()
+        );
     }
 }
