@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mate_purple">#914BFF</color>
+    <color name="mate_purple_dark">#5420A8</color>
+    <color name="mate_background">#120C1E</color>
+    <color name="mate_surface">#211632</color>
+    <color name="mate_white">#FFFFFF</color>
+    <color name="mate_gray">#BDB5C9</color>
+    <color name="mate_creeper_green">#55C94B</color>
+</resources>
