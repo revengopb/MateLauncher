@@ -1,6 +1,8 @@
+
 package com.mate.launcher;
 
 import android.app.Activity;
+import android.content.Intent;
 import android.os.Bundle;
 import android.widget.Button;
 import android.widget.Toast;
@@ -30,11 +32,13 @@ public class MainActivity extends Activity {
                 Toast.LENGTH_SHORT).show()
         );
 
-        modsButton.setOnClickListener(v ->
-            Toast.makeText(this,
-                "Mod manager is coming soon!",
-                Toast.LENGTH_SHORT).show()
-        );
+        modsButton.setOnClickListener(v -> {
+            Intent intent = new Intent(
+                MainActivity.this,
+                ModsManagerActivity.class
+            );
+            startActivity(intent);
+        });
 
         settingsButton.setOnClickListener(v ->
             Toast.makeText(this,
