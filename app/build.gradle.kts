@@ -5,8 +5,7 @@ plugins {
 
 android {
     namespace = "com.mate.launcher"
-    compileSdk = 37
-
+    compileSdk = 36
     defaultConfig {
         applicationId = "com.mate.launcher"
         minSdk = 23
