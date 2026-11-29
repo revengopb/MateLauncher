@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mate_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MATE LAUNCHER"
+            android:textColor="@color/mate_creeper_green"
+            android:textSize="14sp"
+            android:letterSpacing="0.15"
+            android:layout_marginTop="35dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MateClient"
+            android:textColor="@color/mate_white"
+            android:textSize="36sp"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your Minecraft experience starts here."
+            android:textColor="@color/mate_gray"
+            android:textSize="14sp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="35dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="GAME VERSION"
+            android:textColor="@color/mate_gray"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:gravity="center_vertical"
+            android:paddingStart="16dp"
+            android:text="Select Minecraft version"
+            android:textColor="@color/mate_white"
+            android:textSize="15sp"
+            android:background="@color/mate_surface"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/playButton"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="PLAY"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/mate_white"
+            android:backgroundTint="@color/mate_purple"
+            android:layout_marginTop="24dp" />
+
+        <Button
+            android:id="@+id/accountButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Add Account"
+            android:layout_marginTop="14dp" />
+
+        <Button
+            android:id="@+id/modsButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Mods &amp; Customization"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/settingsButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Settings"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="MateLauncher • Android"
+            android:textColor="@color/mate_gray"
+            android:textSize="12sp"
+            android:layout_marginTop="35dp"
+            android:layout_marginBottom="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>
