@@ -1,3 +1,4 @@
+
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
@@ -47,15 +48,15 @@
             android:textSize="12sp"
             android:textStyle="bold" />
 
-        <TextView
+        <!-- Minecraft Version Selector -->
+        <Spinner
+            android:id="@+id/versionSpinner"
             android:layout_width="match_parent"
             android:layout_height="52dp"
-            android:gravity="center_vertical"
-            android:paddingStart="16dp"
-            android:text="Select Minecraft version"
-            android:textColor="@color/mate_white"
-            android:textSize="15sp"
             android:background="@color/mate_surface"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:spinnerMode="dropdown"
             android:layout_marginTop="8dp" />
 
         <Button
