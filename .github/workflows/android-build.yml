@@ -39,7 +39,7 @@ jobs:
           gradle-version: '9.8.2'
 
       - name: Build MateLauncher APK
-        run: gradle --no-daemon :app:assembleDebug
+        run: gradle --no-daemon clean :app:assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
