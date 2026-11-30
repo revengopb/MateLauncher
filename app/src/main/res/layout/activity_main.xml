@@ -22,7 +22,7 @@
                 android:layout_width="36dp"
                 android:layout_height="36dp"
                 android:src="@drawable/mate_logo"
-                android:contentDescription="MateLauncher Logo"/>
+                android:contentDescription="MateLauncher Logo" />
 
             <TextView
                 android:layout_width="wrap_content"
@@ -31,7 +31,7 @@
                 android:text="MateLauncher"
                 android:textColor="#FFFFFF"
                 android:textSize="18sp"
-                android:textStyle="bold"/>
+                android:textStyle="bold" />
         </LinearLayout>
 
         <!-- Quick Actions -->
@@ -42,7 +42,7 @@
             android:text="Quick Actions"
             android:textColor="#FFFFFF"
             android:textSize="15sp"
-            android:textStyle="bold"/>
+            android:textStyle="bold" />
 
         <Button
             android:id="@+id/accountButton"
@@ -54,7 +54,7 @@
             android:textColor="#FFFFFF"
             android:textSize="12sp"
             android:insetTop="0dp"
-            android:insetBottom="0dp"/>
+            android:insetBottom="0dp" />
 
         <Button
             android:id="@+id/modsButton"
@@ -66,7 +66,7 @@
             android:textColor="#FFFFFF"
             android:textSize="12sp"
             android:insetTop="0dp"
-            android:insetBottom="0dp"/>
+            android:insetBottom="0dp" />
 
         <Button
             android:id="@+id/settingsButton"
@@ -78,7 +78,21 @@
             android:textColor="#FFFFFF"
             android:textSize="12sp"
             android:insetTop="0dp"
-            android:insetBottom="0dp"/>
+            android:insetBottom="0dp" />
+
+        <!-- Instances Manager -->
+        <Button
+            android:id="@+id/instancesButton"
+            style="@android:style/Widget.Material.Button.Borderless"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:gravity="center_vertical"
+            android:text="📦   INSTANCES"
+            android:textColor="#00CFEF"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:insetTop="0dp"
+            android:insetBottom="0dp" />
 
         <Button
             android:id="@+id/executeJarButton"
@@ -90,7 +104,7 @@
             android:textColor="#FFFFFF"
             android:textSize="12sp"
             android:insetTop="0dp"
-            android:insetBottom="0dp"/>
+            android:insetBottom="0dp" />
 
         <Button
             android:id="@+id/shareLogButton"
@@ -102,7 +116,7 @@
             android:textColor="#FFFFFF"
             android:textSize="12sp"
             android:insetTop="0dp"
-            android:insetBottom="0dp"/>
+            android:insetBottom="0dp" />
 
         <Button
             android:id="@+id/gameDirectoryButton"
@@ -114,7 +128,7 @@
             android:textColor="#FFFFFF"
             android:textSize="12sp"
             android:insetTop="0dp"
-            android:insetBottom="0dp"/>
+            android:insetBottom="0dp" />
 
         <!-- Version -->
         <LinearLayout
@@ -130,8 +144,7 @@
                 android:layout_weight="1"
                 android:text="☁  Minecraft Version"
                 android:textColor="#FFFFFF"
-                android:textSize="13sp"/>
-
+                android:textSize="13sp" />
         </LinearLayout>
 
         <Spinner
@@ -139,7 +152,7 @@
             android:layout_width="match_parent"
             android:layout_height="42dp"
             android:background="#292929"
-            android:padding="4dp"/>
+            android:padding="4dp" />
 
         <!-- Play -->
         <Button
@@ -151,7 +164,7 @@
             android:text="PLAY"
             android:textColor="#101010"
             android:textSize="16sp"
-            android:textStyle="bold"/>
+            android:textStyle="bold" />
 
         <TextView
             android:layout_width="match_parent"
@@ -160,7 +173,7 @@
             android:gravity="center"
             android:text="MateLauncher • Minecraft Java Edition"
             android:textColor="#777777"
-            android:textSize="10sp"/>
+            android:textSize="10sp" />
 
     </LinearLayout>
 </ScrollView>
