@@ -1,4 +1,3 @@
-
 package com.mate.launcher;
 
 import android.app.Activity;
@@ -40,6 +39,7 @@ public class MainActivity extends Activity {
         Button wikiButton = findViewById(R.id.accountButton);
         Button discordButton = findViewById(R.id.modsButton);
         Button controlsButton = findViewById(R.id.settingsButton);
+        Button instancesButton = findViewById(R.id.instancesButton);
 
         Button executeJarButton = findViewById(R.id.executeJarButton);
         Button shareLogButton = findViewById(R.id.shareLogButton);
@@ -48,34 +48,50 @@ public class MainActivity extends Activity {
 
         loadVersions();
 
+        // Minecraft Play
         playButton.setOnClickListener(v ->
                 Toast.makeText(this,
                         "Minecraft launch integration is coming next!",
                         Toast.LENGTH_SHORT).show()
         );
 
+        // Wiki
         wikiButton.setOnClickListener(v -> openWiki());
 
+        // Discord
         discordButton.setOnClickListener(v ->
                 Toast.makeText(this,
                         "Discord invite link will be added soon!",
                         Toast.LENGTH_SHORT).show()
         );
 
+        // Custom Controls
         controlsButton.setOnClickListener(v ->
                 Toast.makeText(this,
                         "Custom Controls are coming soon!",
                         Toast.LENGTH_SHORT).show()
         );
 
+        // Instances Manager
+        instancesButton.setOnClickListener(v -> {
+            Intent intent = new Intent(
+                    MainActivity.this,
+                    InstancesManagerActivity.class
+            );
+            startActivity(intent);
+        });
+
+        // Execute JAR
         executeJarButton.setOnClickListener(v -> chooseJar());
 
+        // Share Log
         shareLogButton.setOnClickListener(v ->
                 Toast.makeText(this,
                         "Log sharing integration is coming next!",
                         Toast.LENGTH_SHORT).show()
         );
 
+        // Game Directory
         gameDirectoryButton.setOnClickListener(v ->
                 openGameDirectoryPicker()
         );
